@@ -1,0 +1,38 @@
+use bakkal;
+go
+insert into ürünler (urun_id,urun_adi,urun_adet,urun_alis,urun_satis)
+values (1,'gofret',10,20,25)
+
+insert into müsteriler (müsteri_id,müsteri_adi,müseri_soyadi,musteri_urun,musteri_borc)
+values (2,'alihan','ermis',8,150)
+
+insert into toptanci (firma_id,firma_adi,firma_urunleri,firma_adres)
+values (3,'abc',143,'balıkesir')
+
+create table ürünler(
+urun_id int primary key,
+urun_adi varchar(50),
+urun_adet int,
+urun_alis int,
+urun_satis int);
+
+create table müsteriler(
+müsteri_id int primary key,
+müsteri_adi varchar(50),
+müsteri_soyadi varchar(50),
+müsteri_urun int,
+musteri_borc int);
+
+create table toptanci(
+firma_id int primary key,
+firma_adi varchar(50),
+firma_urunleri int,
+firma_adres varchar(50));
+
+select * from müsteriler
+
+update müsteriler
+set toptanci = 3, 'abc', 143, 'balıkesir'
+where 'abc';
+
+delete from ürünler where 1;
